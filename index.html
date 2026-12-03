@@ -1,0 +1,1103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>周薪</title>
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b100f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="周薪">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#f4f5f4; --bg2:#eceeec; --card:#ffffff; --ink:#111614; --muted:#6c7774;
+  --line:rgba(17,22,20,.10);
+  --amber:#a4600a; --amber-bg:#fdf0d9;
+  --shadow:0 1px 2px rgba(17,22,20,.05),0 14px 34px -14px rgba(17,22,20,.22);
+  /* 当前页签的主色，由 body[data-tab] 切换 */
+  --tone:#0f9d76; --tone-ink:#04231b; --tone-bg:#e4f6ee; --tone-fg:#047857;
+  --glow:rgba(15,157,118,.15);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0b100f; --bg2:#151c1a; --card:#141c1a; --ink:#eef3f1; --muted:#87948f;
+    --line:rgba(255,255,255,.09);
+    --amber:#efb45f; --amber-bg:rgba(239,180,95,.12);
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 20px 44px -20px rgba(0,0,0,.75);
+    --tone:#2ecfa3; --tone-ink:#032019; --tone-bg:rgba(46,207,163,.13); --tone-fg:#5fe0bb;
+    --glow:rgba(46,207,163,.13);
+  }
+}
+body[data-tab="period"]{ --tone:#c2506a; --tone-ink:#ffffff; --tone-bg:#fbe7ec; --tone-fg:#a63a55; --glow:rgba(194,80,106,.13); }
+@media (prefers-color-scheme: dark){
+  body[data-tab="period"]{ --tone:#e8839c; --tone-ink:#2b0a12; --tone-bg:rgba(232,131,156,.15); --tone-fg:#f0a3b6; --glow:rgba(232,131,156,.14); }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg); color:var(--ink);
+  font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,Roboto,"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 20px);
+  min-height:100vh;
+}
+main{max-width:520px;margin:0 auto}
+button{font-family:inherit;cursor:pointer}
+button:active{transform:scale(.99)}
+
+/* ── 顶栏 ── */
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 0 14px}
+.seg{display:flex;gap:2px;padding:3px;border-radius:13px;background:var(--bg2);border:1px solid var(--line)}
+.seg-btn{padding:7px 15px;border-radius:10px;border:0;background:none;color:var(--muted);font-size:14px;font-weight:600;transition:background .15s,color .15s}
+.seg-btn.on{background:var(--tone);color:var(--tone-ink)}
+.gear{width:40px;height:40px;margin:-6px -6px -6px 0;border:0;background:none;color:var(--muted);display:flex;align-items:center;justify-content:center;border-radius:50%}
+.gear svg{width:21px;height:21px}
+
+/* ── 主卡 ── */
+.hero{
+  position:relative;overflow:hidden;
+  background:var(--card); border:1px solid var(--line); border-radius:24px;
+  padding:18px 18px 16px; box-shadow:var(--shadow);
+}
+.hero::after{
+  content:"";position:absolute;inset:-40% -30% auto auto;width:240px;height:240px;
+  background:radial-gradient(circle at center,var(--glow),transparent 62%);
+  pointer-events:none;
+}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative}
+.label{font-size:13px;color:var(--muted);letter-spacing:.02em}
+.pill{
+  font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px;white-space:nowrap;
+  background:var(--amber-bg); color:var(--amber);
+}
+.pill.today{background:var(--tone-bg);color:var(--tone-fg)}
+.paydate{margin-top:7px;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums;position:relative}
+
+.amount{
+  display:flex;align-items:baseline;gap:1px;width:100%;
+  margin:10px 0 0;padding:0;border:0;background:none;color:var(--ink);
+  text-align:left;position:relative;
+}
+.cur{font-size:23px;font-weight:600;color:var(--muted);margin-right:3px;align-self:center;transform:translateY(-4px)}
+.num{
+  font-size:54px;font-weight:650;letter-spacing:-2px;line-height:1.06;
+  font-variant-numeric:tabular-nums;
+}
+.amount.empty .cur{display:none}
+.amount.empty .num{font-size:25px;font-weight:600;letter-spacing:0;color:var(--muted)}
+
+.range{margin-top:9px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.paid{
+  margin-top:18px;width:100%;height:52px;border-radius:16px;
+  border:1px solid var(--line);background:transparent;color:var(--ink);
+  font-size:15.5px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.paid.on{background:var(--tone);border-color:transparent;color:var(--tone-ink)}
+.paid .tick{font-size:15px;opacity:0;width:0;transition:opacity .16s}
+.paid.on .tick{opacity:1;width:14px}
+
+/* ── 历史 ── */
+.hist{margin-top:26px}
+.hist-head{display:flex;align-items:baseline;justify-content:space-between;padding:0 4px;margin-bottom:9px}
+.hist-head span:first-child{font-size:13px;color:var(--muted)}
+.hist-su{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+ul.list{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+ul.list li+li{border-top:1px solid var(--line)}
+.row{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;border:0;background:none;color:inherit;font:inherit;text-align:left}
+.row-main{flex:1;display:flex;flex-direction:column;gap:2px;min-width:0}
+.row-date{font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}
+.row-sub{font-size:11.5px;color:var(--muted);opacity:.8;font-variant-numeric:tabular-nums}
+.row-amt{font-size:15px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.row-amt.none{color:var(--muted);font-weight:500}
+.row-tick{width:18px;text-align:center;font-size:12px;color:var(--tone);opacity:.9}
+.row-tick.off{color:var(--muted);opacity:.4}
+.empty-row{padding:18px 16px;color:var(--muted);font-size:13.5px;text-align:center}
+
+.foot{margin:14px 4px 0;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.cross{
+  width:100%;margin-top:16px;padding:12px 14px;border-radius:14px;
+  border:1px dashed var(--line);background:none;color:var(--muted);
+  font-size:13px;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:10px;
+}
+.cross b{color:var(--ink);font-weight:600}
+
+/* ── 提示条 ── */
+.tip{
+  display:flex;align-items:flex-start;gap:9px;margin-top:14px;padding:11px 12px;
+  border-radius:14px;background:var(--amber-bg);color:var(--amber);font-size:12.5px;line-height:1.5;
+}
+.tip b{font-weight:600}
+.tip-x{margin-left:auto;border:0;background:none;color:inherit;font-size:16px;line-height:1;padding:0 2px;opacity:.7}
+
+/* ── 弹层 ── */
+.scrim{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.38);opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.open{opacity:1;pointer-events:auto}
+.sheet{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  background:var(--card);border-radius:24px 24px 0 0;
+  padding:20px 18px calc(env(safe-area-inset-bottom) + 20px);
+  transform:translateY(104%);transition:transform .24s cubic-bezier(.2,.85,.25,1);
+  max-height:88vh;overflow:auto;box-shadow:0 -8px 40px rgba(0,0,0,.18);
+}
+.sheet.open{transform:translateY(0)}
+.sheet h2{margin:0 0 3px;font-size:17px;font-weight:650}
+.sheet .sub{margin:0 0 16px;font-size:13px;color:var(--muted)}
+
+.money{display:flex;align-items:center;gap:7px;padding:12px 15px;border:1px solid var(--line);border-radius:15px;background:var(--bg)}
+.money span{font-size:19px;color:var(--muted)}
+.money input{
+  width:100%;border:0;background:none;outline:none;color:var(--ink);
+  font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;padding:0;
+}
+.money input::placeholder{color:var(--muted);opacity:.55;font-weight:500}
+.check-row{
+  display:flex;align-items:center;gap:10px;width:100%;margin-top:10px;padding:13px 15px;
+  border:1px solid var(--line);border-radius:14px;background:var(--bg);
+  color:var(--ink);font-size:15px;font-weight:600;
+  transition:background .16s,color .16s,border-color .16s;
+}
+.check-row .box{
+  width:20px;height:20px;flex:none;border-radius:6px;border:1.5px solid var(--line);
+  display:flex;align-items:center;justify-content:center;font-size:12px;color:transparent;
+}
+.check-row.on{background:var(--tone-bg);border-color:transparent;color:var(--tone-fg)}
+.check-row.on .box{background:var(--tone);border-color:transparent;color:var(--tone-ink)}
+
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.date{
+  width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-size:16px;font-family:inherit;
+}
+.row-btns{display:flex;gap:10px;margin-top:14px}
+.btn{flex:1;height:50px;border-radius:15px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:15.5px;font-weight:600}
+.btn.primary{background:var(--tone);border-color:transparent;color:var(--tone-ink)}
+.btn.wide{width:100%;flex:none}
+
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:18px}
+.chip{padding:11px 0;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:14px;font-weight:600}
+.chip.on{background:var(--tone);border-color:transparent;color:var(--tone-ink)}
+.sect{font-size:13px;color:var(--muted);margin:0 0 9px}
+.ta{
+  width:100%;min-height:96px;resize:vertical;padding:12px;border-radius:14px;
+  border:1px solid var(--line);background:var(--bg);color:var(--muted);
+  font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;outline:none;
+}
+.danger{color:#c0392b}
+hr.sep{border:0;border-top:1px solid var(--line);margin:20px 0}
+.toast{
+  position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 30px);transform:translate(-50%,14px);
+  z-index:80;background:rgba(20,26,24,.94);color:#fff;font-size:13.5px;
+  padding:10px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+  max-width:86vw;display:flex;align-items:center;gap:10px;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.toast button{
+  border:0;background:none;color:#7fe3c0;font-size:13.5px;font-weight:600;
+  padding:0;white-space:nowrap;
+}
+[hidden]{display:none !important}
+</style>
+</head>
+<body data-tab="pay">
+<main>
+  <div class="top">
+    <div class="seg" role="tablist">
+      <button class="seg-btn on" id="segPay" role="tab" aria-selected="true">工资</button>
+      <button class="seg-btn" id="segPeriod" role="tab" aria-selected="false">姨妈</button>
+    </div>
+    <button class="gear" id="btnSettings" aria-label="设置">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+        <circle cx="12" cy="12" r="3.1"></circle>
+        <path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.7 1.7 0 0 0-1.87-.34 1.7 1.7 0 0 0-1.03 1.56V21a2 2 0 1 1-4 0v-.11a1.7 1.7 0 0 0-1.11-1.56 1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.56-1.03H3a2 2 0 1 1 0-4h.11A1.7 1.7 0 0 0 4.67 8.9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.7 1.7 0 0 0 1.87.34H9a1.7 1.7 0 0 0 1-1.56V3a2 2 0 1 1 4 0v.11a1.7 1.7 0 0 0 1 1.56 1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.7 1.7 0 0 0-.34 1.87V9a1.7 1.7 0 0 0 1.56 1H21a2 2 0 1 1 0 4h-.11a1.7 1.7 0 0 0-1.49 1z"></path>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ═══════ 工资 ═══════ -->
+  <div id="tabPay">
+    <section class="hero" id="hero">
+      <div class="hero-top">
+        <span class="label" id="payLabel">下次发薪</span>
+        <span class="pill" id="countdown">—</span>
+      </div>
+      <div class="paydate" id="payDate">先选发薪日</div>
+
+      <button class="amount empty" id="amountBtn" aria-label="填这一周的金额">
+        <span class="cur">¥</span><span class="num" id="amountText">点这里填金额</span>
+      </button>
+
+      <div class="range" id="rangeText">—</div>
+      <button class="paid" id="paidBtn"><span class="tick">✓</span><span id="paidText">标记为已收到</span></button>
+    </section>
+
+    <section class="hist" id="histSec">
+      <div class="hist-head">
+        <span>最近六周</span>
+        <span class="hist-su" id="histSu"></span>
+      </div>
+      <ul class="list" id="histList"></ul>
+    </section>
+
+    <p class="foot" id="foot"></p>
+    <button class="cross" id="crossPeriod" hidden></button>
+  </div>
+
+  <!-- ═══════ 姨妈 ═══════ -->
+  <div id="tabPeriod" hidden>
+    <section class="hero" id="pHero">
+      <div class="hero-top">
+        <span class="label" id="pLabel">下次姨妈</span>
+        <span class="pill" id="pPill" hidden></span>
+      </div>
+      <div class="amount" id="pBigWrap">
+        <span class="num" id="pBig">—</span>
+      </div>
+      <div class="range" id="pSub">点一下「来了」，之后就能算周期</div>
+
+      <button class="paid" id="pBtn"><span class="tick">✓</span><span id="pBtnText">来了</span></button>
+    </section>
+
+    <section class="hist" id="pHistSec">
+      <div class="hist-head">
+        <span>最近几次</span>
+        <span class="hist-su" id="pSu"></span>
+      </div>
+      <ul class="list" id="pList"></ul>
+    </section>
+
+    <p class="foot" id="pFoot"></p>
+    <p class="foot" id="pNote" hidden></p>
+    <button class="cross" id="crossPay" hidden></button>
+  </div>
+
+  <p class="foot" id="storageNote" hidden>这个浏览器不允许本地保存，关掉页面记录就会丢。</p>
+
+  <div class="tip" id="installTip" hidden>
+    <span id="tipText"></span>
+    <button class="tip-x" id="tipX" aria-label="关闭">×</button>
+  </div>
+</main>
+
+<div class="scrim" id="scrim"></div>
+
+<div class="sheet" id="sheet">
+  <!-- 填金额 -->
+  <div class="panel" id="panel-amount" hidden>
+    <h2 id="amountTitle">这一周</h2>
+    <p class="sub">金额每周不一样，就填这一次的。</p>
+    <label class="money">
+      <span>¥</span>
+      <input id="amountInput" type="text" inputmode="decimal" autocomplete="off" placeholder="0">
+    </label>
+    <button class="check-row" id="amountPaidChip" aria-pressed="false">
+      <span class="box">✓</span><span>这一周已经到账</span>
+    </button>
+    <div class="row-btns">
+      <button class="btn" id="amountClear">清除</button>
+      <button class="btn primary" id="amountSave">保存</button>
+    </div>
+  </div>
+
+  <!-- 改一次经期的日期 -->
+  <div class="panel" id="panel-period" hidden>
+    <h2 id="pdTitle">记录经期</h2>
+    <p class="sub">忘了点也没事，日期可以改。</p>
+    <label class="field"><span>开始</span><input class="date" id="pdStart" type="date"></label>
+    <label class="field"><span>结束（还没结束就留空）</span><input class="date" id="pdEnd" type="date"></label>
+    <div class="row-btns">
+      <button class="btn" id="pdDelete">删除这次</button>
+      <button class="btn primary" id="pdSave">保存</button>
+    </div>
+  </div>
+
+  <!-- 首次设置 -->
+  <div class="panel" id="panel-setup" hidden>
+    <h2>每周哪天发工资？</h2>
+    <p class="sub">选一次就好，之后每周自动算。</p>
+    <div class="chips" id="chipsSetup"></div>
+    <button class="btn primary wide" id="setupDone">好了</button>
+  </div>
+
+  <!-- 设置 -->
+  <div class="panel" id="panel-settings" hidden>
+    <h2>设置</h2>
+    <p class="sub">改完直接生效。</p>
+    <p class="sect">发薪日</p>
+    <div class="chips" id="chipsSettings"></div>
+    <hr class="sep">
+    <p class="sect">备份（这段文字就是全部记录）</p>
+    <textarea class="ta" id="backupBox" spellcheck="false"></textarea>
+    <div class="row-btns">
+      <button class="btn" id="btnCopy">复制</button>
+      <button class="btn primary" id="btnRestore">用这段恢复</button>
+    </div>
+    <hr class="sep">
+    <button class="btn wide danger" id="btnWipe">清空全部记录</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"><span id="toastMsg"></span><button id="toastAct" hidden></button></div>
+
+<noscript><p style="padding:20px">这个页面需要开启 JavaScript 才能用。</p></noscript>
+
+<script>
+(function () {
+  'use strict';
+
+  var KEY = 'zhouxin.v1';
+  var DAY = 86400000;
+  var WD = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
+
+  var mem = null;
+  var storageOK = true;
+  var state = loadState();
+  var sheetKey = null;   // 正在编辑的工资周（yyyy-mm-dd）
+  var pdIndex = -1;      // 正在编辑的经期记录下标
+  var tab = 'pay';
+
+  /* ── 存取 ───────────────────────────────── */
+  function loadState() {
+    var raw = null;
+    try { raw = localStorage.getItem(KEY); } catch (e) { storageOK = false; }
+    var p = null;
+    if (raw) { try { p = JSON.parse(raw); } catch (e) { p = null; } }
+    if (!p && mem) p = mem;
+    if (!p || typeof p !== 'object') p = {};
+
+    var periods = [];
+    if (Array.isArray(p.periods)) {
+      periods = p.periods.filter(function (x) {
+        return x && typeof x.start === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x.start);
+      }).map(function (x) {
+        return {
+          start: x.start,
+          end: (typeof x.end === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x.end)) ? x.end : null
+        };
+      });
+    }
+
+    return {
+      payday: (typeof p.payday === 'number' && p.payday >= 0 && p.payday <= 6) ? p.payday : null,
+      records: (p.records && typeof p.records === 'object') ? p.records : {},
+      periods: periods
+    };
+  }
+
+  function save() {
+    var data = { payday: state.payday, records: state.records, periods: state.periods };
+    try {
+      localStorage.setItem(KEY, JSON.stringify(data));
+    } catch (e) {
+      storageOK = false;
+      mem = data;
+    }
+    if (!storageOK) document.getElementById('storageNote').hidden = false;
+  }
+
+  /* ── 日期 ───────────────────────────────── */
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function ymd(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function parseYmd(s) {
+    var a = String(s).split('-').map(Number);
+    return new Date(a[0], a[1] - 1, a[2]);
+  }
+  function midnight(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
+  function addDays(d, n) { var x = new Date(d); x.setDate(x.getDate() + n); return x; }
+  function todayStr() { return ymd(midnight(new Date())); }
+  // a 比 b 晚几天（同一天 = 0）
+  function diffDays(a, b) { return Math.round((parseYmd(a) - parseYmd(b)) / DAY); }
+
+  function settleFor(today, payday) {
+    var t = midnight(today);
+    var back = (t.getDay() - payday + 7) % 7;
+    return addDays(t, (7 - back) % 7);
+  }
+
+  function fmtDate(d) { return (d.getMonth() + 1) + '月' + d.getDate() + '日'; }
+  function fmtShort(d) { return (d.getMonth() + 1) + '/' + d.getDate(); }
+  function fmtShortStr(s) { return fmtShort(parseYmd(s)); }
+
+  function fmtMoney(v) {
+    if (v === null || v === undefined || v === '') return null;
+    var n = Number(v);
+    if (!isFinite(n)) return null;
+    var s = Number.isInteger(n)
+      ? n.toLocaleString('zh-CN')
+      : n.toLocaleString('zh-CN', { minimumFractionDigits: 1, maximumFractionDigits: 2 });
+    return '¥' + s;
+  }
+
+  function sumOf(dates) {
+    var s = 0, any = false;
+    dates.forEach(function (k) {
+      var r = state.records[k];
+      if (r && r.amount != null && isFinite(Number(r.amount))) { s += Number(r.amount); any = true; }
+    });
+    return any ? s : null;
+  }
+
+  /* ── 经期 ───────────────────────────────── */
+  function sortedPeriods() {
+    return state.periods.slice().sort(function (a, b) {
+      return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0);
+    });
+  }
+
+  // 正在进行中的这一次（含「开始当天」）
+  function activePeriod() {
+    var t = todayStr();
+    var ps = sortedPeriods();
+    for (var i = ps.length - 1; i >= 0; i--) {
+      var p = ps[i];
+      if (!p.start || p.start > t) continue;
+      if (p.end) {
+        // 结束日就是今天＝已经结束了，不再算「进行中」
+        if (p.end > t) return { p: p, day: diffDays(t, p.start) + 1 };
+      } else if (diffDays(t, p.start) < 10) {
+        return { p: p, day: diffDays(t, p.start) + 1 };
+      }
+    }
+    return null;
+  }
+
+  // 周期统计：平均周期、平均经期长度、下次预测
+  function cycleInfo() {
+    var ps = sortedPeriods();
+    var starts = ps.map(function (p) { return p.start; });
+
+    var diffs = [];
+    for (var i = 1; i < starts.length; i++) {
+      var d = diffDays(starts[i], starts[i - 1]);
+      if (d > 10 && d < 90) diffs.push(d);
+    }
+    var recent = diffs.slice(-6);
+    var avg = recent.length
+      ? Math.round(recent.reduce(function (a, b) { return a + b; }, 0) / recent.length)
+      : 28;
+    var spread = recent.length > 1 ? Math.max.apply(null, recent) - Math.min.apply(null, recent) : 0;
+
+    var lens = ps.filter(function (p) { return p.end && p.end >= p.start; })
+      .map(function (p) { return diffDays(p.end, p.start) + 1; })
+      .filter(function (n) { return n > 0 && n < 15; })
+      .slice(-3);
+    var plen = lens.length
+      ? Math.round(lens.reduce(function (a, b) { return a + b; }, 0) / lens.length)
+      : 5;
+
+    var lastStart = starts.length ? starts[starts.length - 1] : null;
+    var next = lastStart ? ymd(addDays(parseYmd(lastStart), avg)) : null;
+
+    return {
+      avg: avg, spread: spread, plen: plen,
+      lastStart: lastStart, next: next,
+      cycles: recent.length, hasEstimate: recent.length > 0
+    };
+  }
+
+  /* ── 渲染：工资 ─────────────────────────── */
+  function renderPay() {
+    var el = {
+      payLabel: document.getElementById('payLabel'),
+      payDate: document.getElementById('payDate'),
+      pill: document.getElementById('countdown'),
+      amountBtn: document.getElementById('amountBtn'),
+      amountText: document.getElementById('amountText'),
+      range: document.getElementById('rangeText'),
+      paidBtn: document.getElementById('paidBtn'),
+      paidText: document.getElementById('paidText'),
+      histSu: document.getElementById('histSu'),
+      histList: document.getElementById('histList'),
+      foot: document.getElementById('foot')
+    };
+
+    if (state.payday === null) {
+      el.payLabel.textContent = '还没设置';
+      el.payDate.textContent = '先选每周哪天发工资';
+      el.pill.textContent = '点右上角设置';
+      el.pill.className = 'pill';
+      el.amountBtn.classList.add('empty');
+      el.amountText.textContent = '点这里设置';
+      el.range.textContent = '选一次就好，之后每周自动算';
+      el.paidBtn.classList.remove('on');
+      el.paidBtn.removeAttribute('aria-pressed');
+      el.paidText.textContent = '设好之后再记录';
+      document.getElementById('histSec').hidden = true;
+      el.foot.hidden = true;
+      return;
+    }
+
+    document.getElementById('histSec').hidden = false;
+
+    var today = new Date();
+    var settle = settleFor(today, state.payday);
+    var days = Math.round((settle - midnight(today)) / DAY);
+    var key = ymd(settle);
+    var rec = state.records[key] || {};
+    var start = addDays(settle, -6);
+
+    el.payLabel.textContent = days === 0 ? '今天是发薪日' : '下次发薪';
+    el.payDate.textContent = fmtDate(settle) + ' ' + WD[settle.getDay()];
+    el.pill.textContent = days === 0 ? '就是今天' : (days === 1 ? '明天' : '还有 ' + days + ' 天');
+    el.pill.className = 'pill' + (days === 0 ? ' today' : '');
+
+    var money = fmtMoney(rec.amount);
+    if (money) {
+      el.amountBtn.classList.remove('empty');
+      el.amountText.textContent = money.slice(1);
+    } else {
+      el.amountBtn.classList.add('empty');
+      el.amountText.textContent = '点这里填金额';
+    }
+
+    el.range.textContent = fmtShort(start) + ' – ' + fmtShort(settle) + ' · 这一周的工资';
+
+    el.paidBtn.classList.toggle('on', !!rec.paid);
+    el.paidBtn.setAttribute('aria-pressed', rec.paid ? 'true' : 'false');
+    el.paidText.textContent = rec.paid ? '已到账' : '标记为已收到';
+
+    var rows = [];
+    var last4 = [];
+    for (var i = 1; i <= 6; i++) {
+      var end = addDays(settle, -7 * i);
+      var s = addDays(end, -6);
+      var k = ymd(end);
+      var r = state.records[k] || {};
+      var m = fmtMoney(r.amount);
+      rows.push(
+        '<li><button class="row" data-key="' + k + '">' +
+          '<span class="row-main"><span class="row-date">' + fmtShort(s) + ' – ' + fmtShort(end) + '</span></span>' +
+          '<span class="row-amt' + (m ? '' : ' none') + '">' + (m || '—') + '</span>' +
+          '<span class="row-tick' + (r.paid ? '' : ' off') + '">' + (r.paid ? '✓' : '○') + '</span>' +
+        '</button></li>'
+      );
+      if (i <= 4) last4.push(k);
+    }
+    last4.unshift(key);
+    el.histList.innerHTML = rows.join('');
+
+    var four = sumOf(last4);
+    var thisMonth = 0, hasMonth = false;
+    Object.keys(state.records).forEach(function (k) {
+      var r = state.records[k];
+      if (!r || r.amount == null || !isFinite(Number(r.amount))) return;
+      var d = parseYmd(k);
+      if (d.getFullYear() === settle.getFullYear() && d.getMonth() === settle.getMonth()) {
+        thisMonth += Number(r.amount);
+        hasMonth = true;
+      }
+    });
+
+    el.histSu.textContent = four === null ? '还没有记录' : '近四周 ' + fmtMoney(four);
+    el.foot.textContent = hasMonth ? '本月合计 ' + fmtMoney(thisMonth) : '';
+    el.foot.hidden = !hasMonth;
+  }
+
+  /* ── 渲染：姨妈 ─────────────────────────── */
+  function renderPeriod() {
+    var el = {
+      label: document.getElementById('pLabel'),
+      pill: document.getElementById('pPill'),
+      big: document.getElementById('pBig'),
+      wrap: document.getElementById('pBigWrap'),
+      sub: document.getElementById('pSub'),
+      btn: document.getElementById('pBtn'),
+      btnText: document.getElementById('pBtnText'),
+      list: document.getElementById('pList'),
+      su: document.getElementById('pSu'),
+      foot: document.getElementById('pFoot'),
+      note: document.getElementById('pNote'),
+      histSec: document.getElementById('pHistSec')
+    };
+
+    var info = cycleInfo();
+    var act = activePeriod();
+
+    el.pill.hidden = true;
+    el.pill.className = 'pill';
+    el.note.hidden = true;
+    el.wrap.classList.remove('empty');
+
+    if (act) {
+      el.label.textContent = '经期进行中';
+      el.big.textContent = '第 ' + act.day + ' 天';
+      el.sub.textContent = fmtDate(parseYmd(act.p.start)) + ' 开始 · 平时约 ' + info.plen + ' 天';
+      el.btn.classList.remove('on');
+      el.btnText.textContent = '结束了';
+
+      if (act.day > 7) {
+        el.note.hidden = false;
+        el.note.textContent = '已经第 ' + act.day + ' 天了。如果早结束了，点一下「结束了」再改日期。';
+      }
+    } else if (info.next) {
+      var d = diffDays(info.next, todayStr());
+      el.label.textContent = '下次姨妈';
+      if (d > 0) {
+        el.big.textContent = d + ' 天';
+        el.sub.textContent = '预计 ' + fmtDate(parseYmd(info.next)) + ' ' + WD[parseYmd(info.next).getDay()];
+      } else if (d === 0) {
+        el.big.textContent = '今天';
+        el.sub.textContent = '预计就是今天 · 平时约 ' + info.avg + ' 天一个周期';
+      } else {
+        el.big.textContent = '晚了 ' + (-d) + ' 天';
+        el.sub.textContent = '预计 ' + fmtDate(parseYmd(info.next)) + ' · 推迟很常见，别紧张';
+      }
+      if (d === 0) { el.pill.hidden = false; el.pill.textContent = '可能就是今天'; el.pill.className = 'pill today'; }
+      if (!info.hasEstimate) el.sub.textContent += ' · 首次按 28 天估算';
+
+      el.btn.classList.remove('on');
+      el.btnText.textContent = '来了';
+    } else {
+      el.label.textContent = '还没有记录';
+      el.wrap.classList.add('empty');
+      el.big.textContent = '点下面「来了」开始';
+      el.sub.textContent = '记一次就有周期，第二次开始准';
+      el.btn.classList.remove('on');
+      el.btnText.textContent = '来了';
+    }
+
+    /* 历史 */
+    var ps = sortedPeriods();
+    var cycleOf = {};
+    for (var i = 1; i < ps.length; i++) {
+      var cd = diffDays(ps[i].start, ps[i - 1].start);
+      if (cd > 0) cycleOf[ps[i].start] = cd;
+    }
+    var recent = ps.slice(-6).reverse();
+    var rows = recent.map(function (p) {
+      var idx = state.periods.indexOf(p);
+      var done = !!p.end;
+      var dur = done ? (diffDays(p.end, p.start) + 1) : null;
+      var right = done ? dur + ' 天' : ('第 ' + (diffDays(todayStr(), p.start) + 1) + ' 天');
+      var sub = done
+        ? (cycleOf[p.start] ? '周期 ' + cycleOf[p.start] + ' 天' : '第一次记录')
+        : '还在进行中';
+      return '<li><button class="row" data-i="' + idx + '">' +
+        '<span class="row-main">' +
+          '<span class="row-date">' + fmtShortStr(p.start) + ' – ' + (done ? fmtShortStr(p.end) : '至今') + '</span>' +
+          '<span class="row-sub">' + sub + '</span>' +
+        '</span>' +
+        '<span class="row-amt">' + right + '</span>' +
+        '<span class="row-tick">›</span>' +
+      '</button></li>';
+    });
+
+    if (!rows.length) {
+      el.histSec.hidden = true;
+    } else {
+      el.histSec.hidden = false;
+      el.list.innerHTML = rows.join('');
+    }
+
+    el.su.textContent = ps.length
+      ? '平均 ' + info.avg + ' 天' + (info.spread > 5 ? '（不太规律）' : '')
+      : '';
+    el.foot.textContent = ps.length
+      ? (info.cycles ? '已记录 ' + ps.length + ' 次 · 经期约 ' + info.plen + ' 天' : '再记一次就能算出你的周期')
+      : '';
+    el.foot.hidden = !ps.length;
+  }
+
+  /* ── 渲染：跨页提示 ─────────────────────── */
+  function renderCross() {
+    var info = cycleInfo();
+    var act = activePeriod();
+    var cp = document.getElementById('crossPeriod');
+    if (!state.periods.length) {
+      cp.hidden = true;
+    } else if (act) {
+      cp.hidden = false;
+      cp.innerHTML = '<span>姨妈：<b>第 ' + act.day + ' 天</b></span><span>去看 ›</span>';
+    } else if (info.next) {
+      var d = diffDays(info.next, todayStr());
+      cp.hidden = false;
+      cp.innerHTML = '<span>姨妈：' + (d > 0 ? '还有 <b>' + d + ' 天</b>' : (d === 0 ? '<b>可能就是今天</b>' : '<b>晚了 ' + (-d) + ' 天</b>')) + '</span><span>去看 ›</span>';
+    } else {
+      cp.hidden = true;
+    }
+
+    var cpay = document.getElementById('crossPay');
+    if (state.payday === null) {
+      cpay.hidden = true;
+    } else {
+      var settle = settleFor(new Date(), state.payday);
+      var days = Math.round((settle - midnight(new Date())) / DAY);
+      var rec = state.records[ymd(settle)] || {};
+      cpay.hidden = false;
+      cpay.innerHTML = '<span>工资：' +
+        (rec.paid ? '<b>这周已到账</b>' : (days === 0 ? '<b>今天发薪</b>' : '还有 <b>' + days + ' 天</b>')) +
+        '</span><span>去看 ›</span>';
+    }
+  }
+
+  function render() {
+    renderPay();
+    renderPeriod();
+    renderCross();
+  }
+
+  /* ── 弹层 ───────────────────────────────── */
+  var scrim = document.getElementById('scrim');
+  var sheet = document.getElementById('sheet');
+
+  function openPanel(id) {
+    var panels = sheet.querySelectorAll('.panel');
+    for (var i = 0; i < panels.length; i++) panels[i].hidden = panels[i].id !== id;
+    scrim.classList.add('open');
+    sheet.classList.add('open');
+  }
+  function closeSheet() {
+    scrim.classList.remove('open');
+    sheet.classList.remove('open');
+    sheetKey = null;
+    pdIndex = -1;
+  }
+  scrim.addEventListener('click', closeSheet);
+
+  function buildChips(box) {
+    box.innerHTML = '';
+    for (var i = 0; i < 7; i++) {
+      (function (idx) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'chip';
+        b.textContent = WD[idx];
+        b.dataset.i = idx;
+        b.addEventListener('click', function () {
+          state.payday = idx;
+          save();
+          syncChips();
+          render();
+        });
+        box.appendChild(b);
+      })(i);
+    }
+  }
+  function syncChips() {
+    ['chipsSetup', 'chipsSettings'].forEach(function (id) {
+      var chips = document.getElementById(id).querySelectorAll('.chip');
+      for (var i = 0; i < chips.length; i++) {
+        chips[i].classList.toggle('on', Number(chips[i].dataset.i) === state.payday);
+      }
+    });
+  }
+
+  /* ── 工资：填金额 ───────────────────────── */
+  var amountInput = document.getElementById('amountInput');
+
+  function openAmount(key) {
+    sheetKey = key;
+    var r = state.records[key] || {};
+    document.getElementById('amountTitle').textContent = fmtDate(parseYmd(key)) + ' 这一周';
+    amountInput.value = (r.amount === null || r.amount === undefined) ? '' : String(r.amount);
+    syncPaidChip();
+    openPanel('panel-amount');
+    setTimeout(function () { amountInput.focus(); }, 260);
+  }
+
+  var paidChip = document.getElementById('amountPaidChip');
+
+  function syncPaidChip() {
+    var r = (sheetKey && state.records[sheetKey]) || {};
+    paidChip.classList.toggle('on', !!r.paid);
+    paidChip.setAttribute('aria-pressed', r.paid ? 'true' : 'false');
+  }
+
+  paidChip.addEventListener('click', function () {
+    if (!sheetKey) return;
+    var k = sheetKey;
+    var r = state.records[k] || {};
+    r.paid = !r.paid;
+    if (!r.paid && r.amount == null) delete state.records[k];
+    else state.records[k] = r;
+    save();
+    syncPaidChip();
+    render();
+  });
+
+  function commitAmount(val) {
+    if (!sheetKey) return;
+    var k = sheetKey;
+    var r = state.records[k] || {};
+    if (val === null) { delete r.amount; }
+    else { r.amount = val; }
+    if (r.amount == null && !r.paid) delete state.records[k];
+    else state.records[k] = r;
+    save();
+    render();
+    closeSheet();
+  }
+
+  document.getElementById('amountSave').addEventListener('click', function () {
+    var raw = amountInput.value.replace(/[,\s¥]/g, '').trim();
+    if (raw === '') { commitAmount(null); return; }
+    var n = Number(raw);
+    if (!isFinite(n) || n < 0) { toast('金额看着不对'); return; }
+    commitAmount(n);
+  });
+  document.getElementById('amountClear').addEventListener('click', function () { commitAmount(null); });
+  amountInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') document.getElementById('amountSave').click();
+  });
+
+  /* ── 工资：交互 ─────────────────────────── */
+  document.getElementById('amountBtn').addEventListener('click', function () {
+    if (state.payday === null) { openPanel('panel-setup'); return; }
+    openAmount(ymd(settleFor(new Date(), state.payday)));
+  });
+
+  document.getElementById('paidBtn').addEventListener('click', function () {
+    if (state.payday === null) { openPanel('panel-setup'); return; }
+    var k = ymd(settleFor(new Date(), state.payday));
+    var r = state.records[k] || {};
+    r.paid = !r.paid;
+    if (!r.paid && r.amount == null) delete state.records[k];
+    else state.records[k] = r;
+    save();
+    render();
+    if (r.paid) toast('记下了 ✓');
+  });
+
+  document.getElementById('histList').addEventListener('click', function (e) {
+    var btn = e.target.closest('.row');
+    if (btn) openAmount(btn.dataset.key);
+  });
+
+  /* ── 经期：交互 ─────────────────────────── */
+  function recordStart() {
+    var t = todayStr();
+    var exists = state.periods.some(function (p) { return p.start === t; });
+    if (exists) { toast('今天已经记过了'); return; }
+    state.periods.push({ start: t, end: null });
+    sortPeriodsInPlace();
+    save();
+    render();
+    var idx = state.periods.findIndex(function (p) { return p.start === t; });
+    toast('记下了 · ' + fmtDate(parseYmd(t)) + ' 开始', '改日期', function () { openPeriod(idx); });
+  }
+
+  function recordEnd() {
+    var act = activePeriod();
+    if (!act) return;
+    var t = todayStr();
+    act.p.end = (t < act.p.start) ? act.p.start : t;
+    save();
+    render();
+    toast('记下了 · 这次 ' + (diffDays(act.p.end, act.p.start) + 1) + ' 天');
+  }
+
+  function sortPeriodsInPlace() {
+    state.periods.sort(function (a, b) { return a.start < b.start ? -1 : (a.start > b.start ? 1 : 0); });
+  }
+
+  document.getElementById('pBtn').addEventListener('click', function () {
+    if (activePeriod()) recordEnd();
+    else recordStart();
+  });
+
+  function openPeriod(idx) {
+    pdIndex = idx;
+    var p = state.periods[idx];
+    if (!p) return;
+    document.getElementById('pdTitle').textContent = fmtDate(parseYmd(p.start)) + ' 这一次';
+    document.getElementById('pdStart').value = p.start;
+    document.getElementById('pdEnd').value = p.end || '';
+    openPanel('panel-period');
+  }
+
+  document.getElementById('pList').addEventListener('click', function (e) {
+    var btn = e.target.closest('.row');
+    if (btn) openPeriod(Number(btn.dataset.i));
+  });
+
+  document.getElementById('pdSave').addEventListener('click', function () {
+    if (pdIndex < 0 || !state.periods[pdIndex]) { closeSheet(); return; }
+    var s = document.getElementById('pdStart').value;
+    var e = document.getElementById('pdEnd').value;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(s)) { toast('开始日期没填对'); return; }
+    if (e && e < s) { toast('结束日期早于开始，检查一下'); return; }
+    state.periods[pdIndex] = { start: s, end: e || null };
+    sortPeriodsInPlace();
+    save();
+    render();
+    closeSheet();
+    toast('已保存');
+  });
+
+  document.getElementById('pdDelete').addEventListener('click', function () {
+    if (pdIndex < 0 || !state.periods[pdIndex]) { closeSheet(); return; }
+    if (!window.confirm('删掉这一次记录？')) return;
+    state.periods.splice(pdIndex, 1);
+    save();
+    render();
+    closeSheet();
+    toast('已删除');
+  });
+
+  /* ── 页签 ───────────────────────────────── */
+  function setTab(t, remember) {
+    tab = (t === 'period') ? 'period' : 'pay';
+    document.body.dataset.tab = tab;
+    document.getElementById('tabPay').hidden = tab !== 'pay';
+    document.getElementById('tabPeriod').hidden = tab !== 'period';
+    var sp = document.getElementById('segPay'), sq = document.getElementById('segPeriod');
+    sp.classList.toggle('on', tab === 'pay');
+    sq.classList.toggle('on', tab === 'period');
+    sp.setAttribute('aria-selected', tab === 'pay' ? 'true' : 'false');
+    sq.setAttribute('aria-selected', tab === 'period' ? 'true' : 'false');
+    if (remember) { try { localStorage.setItem(KEY + '.tab', tab); } catch (e) {} }
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  document.getElementById('segPay').addEventListener('click', function () { setTab('pay', true); });
+  document.getElementById('segPeriod').addEventListener('click', function () { setTab('period', true); });
+  document.getElementById('crossPeriod').addEventListener('click', function () { setTab('period', true); });
+  document.getElementById('crossPay').addEventListener('click', function () { setTab('pay', true); });
+
+  /* ── 设置 ───────────────────────────────── */
+  document.getElementById('btnSettings').addEventListener('click', function () {
+    document.getElementById('backupBox').value = JSON.stringify(
+      { payday: state.payday, records: state.records, periods: state.periods }, null, 2
+    );
+    syncChips();
+    openPanel('panel-settings');
+  });
+
+  document.getElementById('setupDone').addEventListener('click', function () {
+    closeSheet();
+    render();
+  });
+
+  document.getElementById('btnCopy').addEventListener('click', function () {
+    var t = JSON.stringify({ payday: state.payday, records: state.records, periods: state.periods }, null, 2);
+    var box = document.getElementById('backupBox');
+    box.value = t;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(t).then(function () { toast('备份已复制'); },
+        function () { box.focus(); box.select(); toast('已选中，手动复制'); });
+    } else {
+      box.focus(); box.select(); toast('已选中，手动复制');
+    }
+  });
+
+  document.getElementById('btnRestore').addEventListener('click', function () {
+    var box = document.getElementById('backupBox');
+    var t = box.value.trim();
+    if (!t) { toast('先把备份内容贴进来'); return; }
+    try {
+      var p = JSON.parse(t);
+      if (!p || typeof p !== 'object') throw new Error('bad');
+      if (typeof p.payday === 'number' && p.payday >= 0 && p.payday <= 6) state.payday = p.payday;
+      if (p.records && typeof p.records === 'object') state.records = p.records;
+      if (Array.isArray(p.periods)) {
+        state.periods = p.periods.filter(function (x) {
+          return x && typeof x.start === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(x.start);
+        }).map(function (x) {
+          return { start: x.start, end: (typeof x.end === 'string' && x.end) ? x.end : null };
+        });
+      }
+      save();
+      syncChips();
+      render();
+      closeSheet();
+      toast('已恢复');
+    } catch (err) {
+      toast('这段内容不是有效的备份');
+    }
+  });
+
+  document.getElementById('btnWipe').addEventListener('click', function () {
+    if (!window.confirm('清空所有工资和经期记录？这一步撤不回来。')) return;
+    state.records = {};
+    state.periods = [];
+    save();
+    render();
+    closeSheet();
+    toast('已清空');
+  });
+
+  /* ── 提示 ───────────────────────────────── */
+  var toastTimer = null;
+
+  function toast(msg, actLabel, cb) {
+    var t = document.getElementById('toast');
+    var m = document.getElementById('toastMsg');
+    var a = document.getElementById('toastAct');
+    m.textContent = msg;
+    if (actLabel && cb) {
+      a.hidden = false;
+      a.textContent = actLabel;
+      a.onclick = function () {
+        t.classList.remove('show');
+        clearTimeout(toastTimer);
+        cb();
+      };
+    } else {
+      a.hidden = true;
+      a.onclick = null;
+    }
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, actLabel ? 5000 : 1800);
+  }
+
+  (function installTip() {
+    var standalone = (window.navigator.standalone === true) ||
+      (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches);
+    if (standalone) return;
+
+    var ua = navigator.userAgent || '';
+    var isIOS = /iphone|ipad|ipod/i.test(ua) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    var isAndroid = /android/i.test(ua);
+    if (!isIOS && !isAndroid) return;
+
+    var seen = false;
+    try { seen = localStorage.getItem(KEY + '.tip') === '1'; } catch (e) {}
+    if (seen) return;
+
+    var tip = document.getElementById('installTip');
+    document.getElementById('tipText').innerHTML = isAndroid
+      ? '想一点就开：点浏览器右上角 <b>三个点</b> → <b>安装应用</b>（或「添加到主屏幕」），以后就是桌面图标。'
+      : '想一点就开：点下方 <b>分享</b> → <b>添加到主屏幕</b>，以后图标就在桌面上。';
+    tip.hidden = false;
+
+    document.getElementById('tipX').addEventListener('click', function () {
+      tip.hidden = true;
+      try { localStorage.setItem(KEY + '.tip', '1'); } catch (e) {}
+    });
+  })();
+
+  /* ── 启动 ───────────────────────────────── */
+  buildChips(document.getElementById('chipsSetup'));
+  buildChips(document.getElementById('chipsSettings'));
+  syncChips();
+
+  var savedTab = null;
+  try { savedTab = localStorage.getItem(KEY + '.tab'); } catch (e) {}
+  setTab(savedTab === 'period' ? 'period' : 'pay', false);
+
+  if (state.payday === null) openPanel('panel-setup');
+})();
+</script>
+
+<script>
+// 只有通过 https（或 localhost）打开时才注册离线缓存。
+// 直接双击 / 从聊天里发文件打开时，这里会安静跳过，页面照常工作。
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>
+</html>
